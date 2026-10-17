@@ -35,14 +35,13 @@ jobs:
           FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
         run: |
           ftp() { curl -s --ssl-reqd -k --user "$FTP_USERNAME:$FTP_PASSWORD" "$@"; }
-          echo "=== absolute root / ==="
-          ftp "ftp://$FTP_SERVER/%2F" -l || echo "(not found)"
-          echo "=== login dir: _next/static/chunks/ ==="
-          ftp "ftp://$FTP_SERVER/_next/static/chunks/" -l || echo "(not found)"
-          echo "=== login dir: index.html date ==="
-          ftp -I "ftp://$FTP_SERVER/index.html" | grep -i last-modified || true
-          echo "=== login dir: index.html issuer ==="
-          ftp "ftp://$FTP_SERVER/index.html" | grep -o '[A-Z]*<!-- --> · <!-- -->Expected' || true
+          echo "=== /domains/ ==="
+          ftp "ftp://$FTP_SERVER/%2Fdomains/" -l || echo "(not found)"
+          echo "=== /domains/teamss.fr/public_html/ ==="
+          # fails the job (before deploying) if the target folder doesn't exist
+          ftp "ftp://$FTP_SERVER/%2Fdomains/teamss.fr/public_html/" -l
+          echo "=== live index.html issuer ==="
+          ftp "ftp://$FTP_SERVER/%2Fdomains/teamss.fr/public_html/index.html" | grep -o '[A-Z]*<!-- --> · <!-- -->Expected' || true
 
       - name: FTP
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
@@ -53,4 +52,4 @@ jobs:
           protocol: ftps
           port: 21
           local-dir: ./out/
-          server-dir: /public_html/
+          server-dir: /domains/teamss.fr/public_html/
