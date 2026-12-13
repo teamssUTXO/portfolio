@@ -12,7 +12,7 @@ export type Experience = {
 
 export const experience: Experience[] = [
   {
-    role: "AI developer - apprenticeship",
+    role: "AI engineer - apprenticeship",
     organisation: "Agirc-Arrco",
     href: "https://www.agirc-arrco.fr/",
     location: "Orléans, France",

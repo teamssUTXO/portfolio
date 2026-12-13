@@ -1,7 +1,7 @@
 export const profile = {
   name: "Tim",
   alias: "teamssUTXO",
-  role: "AI Developer & FOSS Contributor",
+  role: "AI Engineer & FOSS Contributor",
   school: "CESI School of Engineering",
   location: "France",
   responseTime: "Usually replies within 24h",
@@ -11,9 +11,9 @@ export const profile = {
   intro:
     "Building systems built for or augmented by AI, that's my daily work.",
   bio: [
-    "I'm an AI developer, a fourth-year computer engineering student and a FOSS contributor in my spare time. I build AI systems with one goal: make things easier for users, and harder for computers.",
+    "I'm an AI engineer, a fourth-year computer engineering student and a FOSS contributor in my spare time. I build AI systems with one goal: make things easier for users, and harder for computers.",
     "When I'm not coding, I'm usually out running or on a tennis court. The rest of my free time goes into side projects, tech watch and the occasional conference.",
-    "Next up: an internship abroad in summer 2027, as an AI or full-stack developer. I'm looking for a team building ambitious products, where I can learn fast and take on real responsibility. If that sounds like your team, let's talk.",
+    "Next up: an internship abroad in summer 2027, as an AI or full-stack engineer. I'm looking for a team building ambitious products, where I can learn fast and take on real responsibility. If that sounds like your team, let's talk.",
   ],
   socials: {
     github: "https://github.com/teamssUTXO",

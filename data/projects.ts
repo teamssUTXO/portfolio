@@ -19,7 +19,7 @@ export const projects: Project[] = [
     title: "RLBattle",
     kind: "personal",
     summary:
-      "A new way to compete on Rocket League: players record their best goals, then rate each other's clips live to climb the leaderboard.",
+      "WIP. A new way to compete on Rocket League: players record their best goals, then rate each other's clips live to climb the leaderboard.",
     stack: ["Rust", "Tauri", "Next.js"],
     href: "https://github.com/teamssUTXO/RLBattle/",
   },
@@ -67,8 +67,8 @@ export const projects: Project[] = [
     title: "SHA256",
     kind: "personal",
     summary:
-      "SHA-256 written from scratch in C, following the NIST standard and tested against its official test vectors.",
-    stack: ["C", "Hash"],
+      "SHA-256 written from scratch in C, following the NIST standard and tested against its official test vectors. Tip: use SHA-512 now",
+    stack: ["C", "Cryptography", "Hash"],
     href: "https://github.com/teamssUTXO/SHA256/",
   },
 ];
